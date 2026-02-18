@@ -1,0 +1,24 @@
+2026-01-23 03:15:31,974 ERROR frappe Error while inserting deferred Route History record: Could not find User: galangpriottama@gmail.com
+Site: irfan.cabs
+Form Dict: {}
+2026-01-23 03:15:31,976 ERROR frappe Error while inserting deferred Route History record: Could not find User: galangpriottama@gmail.com
+Site: irfan.cabs
+Form Dict: {}
+2026-01-23 03:15:31,977 ERROR frappe Error while inserting deferred Route History record: Could not find User: galangpriottama@gmail.com
+Site: irfan.cabs
+Form Dict: {}
+2026-01-23 03:15:31,979 ERROR frappe Error while inserting deferred Route History record: Could not find User: galangpriottama@gmail.com
+Site: irfan.cabs
+Form Dict: {}
+2026-01-23 03:15:31,980 ERROR frappe Error while inserting deferred Route History record: Could not find User: galangpriottama@gmail.com
+Site: irfan.cabs
+Form Dict: {}
+2026-01-23 03:15:31,982 ERROR frappe Error while inserting deferred Route History record: Could not find User: galangpriottama@gmail.com
+Site: irfan.cabs
+Form Dict: {}
+2026-01-23 03:15:31,983 ERROR frappe Error while inserting deferred Route History record: Could not find User: galangpriottama@gmail.com
+Site: irfan.cabs
+Form Dict: {}
+2026-02-11 09:54:10,729 ERROR frappe New Exception collected in error log
+Site: irfan.cabs
+Form Dict: {'doc': '{"name":"AirAsia-0020-CGK-to-CGK-0021","owner":"Administrator","creation":"2026-02-06 02:06:03.144053","modified":"2026-02-09 18:37:55.683827","modified_by":"Administrator","docstatus":0,"idx":0,"passenger":4,"source_airport":"Soekarno-Hatta International Airport","destination_airport":"Soekarno-Hatta International Airport","source_airport_code":"CGK","destination_airport_code":"CGK","status":"Checked-In","flight_price":500000,"total_amount":0,"flight":"GatamaAir-0022","departure_date":"2026-02-06","daparture_time":"2:10:01","duration_of_flight":3600,"doctype":"Airplane Ticket","add_ons":[{"docstatus":0,"doctype":"Airplane Ticket Add-on Item","name":"new-airplane-ticket-add-on-item-ckwwurswgv","__islocal":1,"__unsaved":1,"owner":"Administrator","amount":0,"parent":"AirAsia-0020-CGK-to-CGK-0021","parentfield":"add_ons","parenttype":"Airplane Ticket","idx":1,"__unedited":false,"item":"In-flight Meal"},{"docstatus":0,"doctype":"Airplane Ticket Add-on Item","name":"new-airplane-ticket-add-on-item-zexlxsuoox","__islocal":1,"__unsaved":1,"owner":"Administrator","amount":0,"parent":"AirAsia-0020-CGK-to-CGK-0021","parentfield":"add_ons","parenttype":"Airplane Ticket","idx":2,"__unedited":false,"item":"Extra Baggage"}],"__last_sync_on":"2026-02-11T09:53:47.973Z","__unsaved":1}', 'action': 'Save', 'cmd': 'frappe.desk.form.save.savedocs'}

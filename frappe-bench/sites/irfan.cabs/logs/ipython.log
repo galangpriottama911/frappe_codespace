@@ -1,0 +1,70 @@
+2026-02-11 02:28:15,694 INFO ipython === bench console session ===
+2026-02-11 02:28:15,695 INFO ipython frappe.has_permission("Workspace","create")
+2026-02-11 02:28:15,695 INFO ipython === session end ===
+2026-02-11 02:31:26,155 INFO ipython === bench console session ===
+2026-02-11 02:31:26,155 INFO ipython frappe.conf.developer_mode
+2026-02-11 02:31:26,155 INFO ipython === session end ===
+2026-02-11 02:36:31,930 INFO ipython === bench console session ===
+2026-02-11 02:36:31,930 INFO ipython frappe.db.get_value("System Settings", None, "enable_workspace_builder")
+2026-02-11 02:36:31,930 INFO ipython frappe.get_roles()
+2026-02-11 02:36:31,931 INFO ipython === session end ===
+2026-02-11 02:47:09,894 INFO ipython === bench console session ===
+2026-02-11 02:47:09,894 INFO ipython w = frappe.get_doc({
+    "doctype": "Workspace",
+    "title": "Airplane Mode",
+    "icon": "airplane",
+    "module": "Airplane Mode",
+    "is_standard": 0,
+})
+w.insert(ignore_permissions=True)frappe.db.commit()
+2026-02-11 02:47:09,894 INFO ipython w = frappe.get_doc({
+"doctype": "Workspace",
+"title": "Airplane Mode",
+ "icon": "airplane",
+ "module": "Airplane Mode",
+ "is_standard": 0,
+ })
+2026-02-11 02:47:09,894 INFO ipython w = frappe.get_doc({
+"doctype": "Workspace",
+"title": "Airplane Mode",
+ "icon": "airplane",
+ "module": "Airplane Mode",
+ "is_standard": 0,
+ })
+w.insert(ignore_permissions=True)
+frappe.db.commit()
+2026-02-11 02:47:09,895 INFO ipython clear
+2026-02-11 02:47:09,895 INFO ipython frappe.get_meta("Workspace")
+2026-02-11 02:47:09,895 INFO ipython frappe.db.set_value("System Settings", None, "enable_workspace_builder", 1)
+2026-02-11 02:47:09,895 INFO ipython frappe.has_permission("Workspace", "create")
+2026-02-11 02:47:09,895 INFO ipython frappe.db.commit()
+2026-02-11 02:47:09,895 INFO ipython === session end ===
+2026-02-11 02:50:18,480 INFO ipython === bench console session ===
+2026-02-11 02:50:18,480 INFO ipython frappe.db.get_value("System Settings", None, "enable_workspace_builder")
+2026-02-11 02:50:18,480 INFO ipython frappe.get_conf().developer_mode
+2026-02-11 02:50:18,480 INFO ipython frappe.db.get_all("Module Def", pluck="module_name")
+2026-02-11 02:50:18,480 INFO ipython === session end ===
+2026-02-11 02:56:10,805 INFO ipython === bench console session ===
+2026-02-11 02:56:10,805 INFO ipython frappe.get_conf().developer_mode
+2026-02-11 02:56:10,805 INFO ipython frappe.db.get_all("Module Def", pluck="module_name")
+2026-02-11 02:56:10,805 INFO ipython === session end ===
+2026-02-11 02:58:36,279 INFO ipython === bench console session ===
+2026-02-11 02:58:36,279 INFO ipython ls
+2026-02-11 02:58:36,279 INFO ipython cd apps.json
+2026-02-11 02:58:36,279 INFO ipython clear
+2026-02-11 02:58:36,279 INFO ipython === session end ===
+2026-02-11 09:05:50,428 INFO ipython === bench console session ===
+2026-02-11 09:05:50,429 INFO ipython frappe.db.get_all("User")
+2026-02-11 09:05:50,429 INFO ipython frappe.db.get_doc("User", "Administrator")
+2026-02-11 09:05:50,429 INFO ipython frappe.get_doc("User", "Administrator")
+2026-02-11 09:05:50,429 INFO ipython frappe.throw("Error")
+2026-02-11 09:05:50,429 INFO ipython clear
+2026-02-11 09:05:50,429 INFO ipython users = frappe.db.get_all("User", pluck="name")
+2026-02-11 09:05:50,429 INFO ipython === session end ===
+2026-02-18 09:49:09,538 INFO ipython === bench console session ===
+2026-02-18 09:49:09,539 INFO ipython === session end ===
+2026-02-18 09:53:42,396 INFO ipython === bench console session ===
+2026-02-18 09:53:42,403 INFO ipython import airplane_mode.patches.v1.populate_seats
+2026-02-18 09:53:42,403 INFO ipython import airplane_mode.patches.v1.populate_seats
+print("IMPORT OK")
+2026-02-18 09:53:42,403 INFO ipython === session end ===
